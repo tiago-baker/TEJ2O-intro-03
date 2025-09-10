@@ -1,8 +1,8 @@
 /* Copyright (c) 2020 MTHS All rights reserved
  *
- * Created by: XXX
- * Created on: Sep 2020
- * This program ...
+ * Created by: Tiago baker
+ * Created on: Sep 2025
+ * This program says hello Tiago
 */
 
-basic.showString('Hello, World!')
+basic.showString('Hello, Tiago!')
